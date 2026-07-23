@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Stillpoint — Derin Kuas</title>
+<meta name="description" content="Stillpoint — a 2D dark fantasy combat game built in 48 hours for a Tencent Games jam. UI, sound, and character design by Derin Kuas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="../index.html" class="logo">DERIN<span>KUAS</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="project-hero">
+    <a href="../index.html#projects" class="back-link">← All Projects</a>
+    <p class="hero-eyebrow">03 / UNITY (C#)</p>
+    <h1>Stillpoint</h1>
+    <p class="project-roles-lg">UI Design · Sound Design · Character Design</p>
+    <div class="project-tags">
+      <span>2D Combat</span>
+      <span>Dark Fantasy</span>
+      <span>Game Jam</span>
+    </div>
+  </section>
+
+  <section class="project-media">
+    <div class="hero-image">
+      <img src="../assets/stillpoint-3.jpg" alt="Stillpoint — a wizard confronts the cathedral's crowd">
+    </div>
+  </section>
+
+  <section class="project-body">
+    <div class="body-col">
+      <h2>Overview</h2>
+      <p>Stillpoint is a 2D dark fantasy game about a wizard exploring a gothic cathedral, built entirely within a 48-hour Tencent Games jam at Kingston University. The core mechanic is a single balance meter between light and dark magic — lean too far toward either side and the cathedral's guardians awaken.</p>
+      <p>The game leans on hand-crafted pixel art environments with atmospheric lighting and parallax, and an adaptive soundtrack that shifts in real time with the player's current balance state, reinforcing the tension of the mechanic without extra UI.</p>
+
+      <h2>My Role</h2>
+      <p>I worked on UI, sound, and character design with a small team of partners, under serious jam time pressure — getting the balance meter, audio state changes, and character presentation feeling cohesive within the 48-hour window.</p>
+    </div>
+
+    <aside class="body-meta">
+      <div class="meta-block">
+        <span class="meta-label">Engine</span>
+        <span class="meta-value">Unity (C#)</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Genre</span>
+        <span class="meta-value">2D Dark Fantasy Combat</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Made For</span>
+        <span class="meta-value">Tencent Games Jam, Kingston University</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Dev Time</span>
+        <span class="meta-value">48 hours</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">My Role</span>
+        <span class="meta-value">UI, Sound, Character Design</span>
+      </div>
+      <div class="project-links">
+        <a href="https://purvp.netlify.app/stillpoint.html" target="_blank" rel="noopener">Play ↗</a>
+      </div>
+    </aside>
+  </section>
+
+  <section class="shot-grid-section">
+    <h2>Gameplay Video</h2>
+    <div class="media-embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/iDKBULnbA78" title="Stillpoint Gameplay" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="shot-grid-section">
+    <h2>Screenshots</h2>
+    <div class="shot-grid">
+      <button class="gallery-thumb" data-full="../assets/stillpoint-1.jpg"><img src="../assets/stillpoint-1.jpg" alt="Stillpoint title card" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/stillpoint-2.jpg"><img src="../assets/stillpoint-2.jpg" alt="Stillpoint in-game visual" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/stillpoint-3.jpg"><img src="../assets/stillpoint-3.jpg" alt="Stillpoint — the wizard confronts the cathedral's crowd" loading="lazy"></button>
+    </div>
+  </section>
+
+  <nav class="project-footer-nav">
+    <a href="tide-n-tidy.html" class="btn btn-ghost">← Tide 'n Tidy</a>
+    <a href="wild-cards.html" class="btn btn-primary">Next: Wild Cards →</a>
+  </nav>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Derin Kuas. All rights reserved.</p>
+</footer>
+
+<script src="../script.js?v=2"></script>
+</body>
+</html>

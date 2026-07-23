@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Derin Kuas — Game Designer</title>
+<meta name="description" content="Portfolio of Derin Kuas, game designer specializing in level design, mechanics, sound, and UI.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header" id="top">
+  <nav class="nav">
+    <a href="#top" class="logo">DERIN<span>KUAS</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">// GAME DESIGNER</p>
+      <h1>DERIN <span class="accent">KUAS</span></h1>
+      <p class="hero-tagline">Designing levels, systems, and sound that pull players into a world and don't let go.</p>
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-ghost">Get In Touch</a>
+        <a href="assets/Derin_Kuas_CV.pdf" target="_blank" rel="noopener" class="btn btn-ghost">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="projects">
+    <div class="section-head">
+      <p class="section-tag">01 / SELECTED WORK</p>
+      <h2>Projects</h2>
+    </div>
+
+    <div class="project-grid">
+
+      <a href="projects/time-ii-cure.html" class="project-card">
+        <div class="project-card-thumb">
+          <img src="assets/timeiicure-cover.jpg" alt="Time II Cure cover art" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-header">
+            <span class="project-index">01</span>
+            <span class="project-engine">Unreal Engine 4</span>
+          </div>
+          <h3>Time II Cure</h3>
+          <p class="project-roles">Level Design · Mechanics · Sound Design</p>
+          <p class="project-desc">A time-travel shooter prototype. A soldier journeys through past eras to retrieve components needed for a cure, confronting the rogue scientist behind the outbreak along the way.</p>
+          <div class="project-tags">
+            <span>Shooter</span>
+            <span>Time-Travel</span>
+            <span>Prototype</span>
+          </div>
+          <span class="project-card-cta">View Project →</span>
+        </div>
+      </a>
+
+      <a href="projects/tide-n-tidy.html" class="project-card">
+        <div class="project-card-thumb">
+          <img src="assets/tide-01-dock.webp" alt="Tide 'n Tidy — dock and beach overview" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-header">
+            <span class="project-index">02</span>
+            <span class="project-engine">Unreal Engine 5</span>
+          </div>
+          <h3>Tide 'n Tidy</h3>
+          <p class="project-roles">Level Design · Audio Design</p>
+          <p class="project-desc">A five-day life-sim built around a polluted coastal bay, balancing fishing, cooking, and serving customers with cleaning up the coastline. Built with a 7-person team.</p>
+          <div class="project-tags">
+            <span>Life-Sim</span>
+            <span>Team Project</span>
+            <span>Sustainability</span>
+          </div>
+          <span class="project-card-cta">View Project →</span>
+        </div>
+      </a>
+
+      <a href="projects/stillpoint.html" class="project-card">
+        <div class="project-card-thumb">
+          <img src="assets/stillpoint-3.jpg" alt="Stillpoint — a wizard confronts the cathedral's crowd" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-header">
+            <span class="project-index">03</span>
+            <span class="project-engine">Unity (C#)</span>
+          </div>
+          <h3>Stillpoint</h3>
+          <p class="project-roles">UI Design · Sound Design · Character Design</p>
+          <p class="project-desc">A wizard explores a gothic cathedral, balancing light and dark magic on a single meter — tip too far and the guardians awaken. Built in 48 hours for a Tencent Games jam.</p>
+          <div class="project-tags">
+            <span>2D Combat</span>
+            <span>Dark Fantasy</span>
+            <span>Game Jam</span>
+          </div>
+          <span class="project-card-cta">View Project →</span>
+        </div>
+      </a>
+
+      <a href="projects/wild-cards.html" class="project-card">
+        <div class="project-card-thumb">
+          <img src="assets/wildcards-ui-mainmenu.jpg" alt="Wild Cards — main menu, neon cyan/pink sci-fi UI" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-header">
+            <span class="project-index">04</span>
+            <span class="project-engine">Unity + Photon</span>
+          </div>
+          <h3>Wild Cards</h3>
+          <p class="project-roles">UI Design · Sound Design · Game Design Document</p>
+          <p class="project-desc">A competitive PvP platformer where losing is rewarded, not punished: only the losing player draws cards each round. I designed the full UI layer — HUD, menus, card selection, and feedback screens.</p>
+          <div class="project-tags">
+            <span>PvP Platformer</span>
+            <span>Multiplayer</span>
+            <span>Roguelike</span>
+          </div>
+          <span class="project-card-cta">View Project →</span>
+        </div>
+      </a>
+
+      <a href="projects/calm-mode.html" class="project-card">
+        <div class="project-card-thumb">
+          <img src="assets/calmmode-hud.png" alt="Calm Mode HUD — soft orange damage feedback overlay" loading="lazy">
+        </div>
+        <div class="project-card-body">
+          <div class="project-card-header">
+            <span class="project-index">05</span>
+            <span class="project-engine">Figma</span>
+          </div>
+          <h3>Calm Competitive Mode</h3>
+          <p class="project-roles">UX Research · UI Design · Prototyping</p>
+          <p class="project-desc">A UX research and design project redesigning the highest-stress moments in competitive FPS UI — damage feedback, death screens, and results — to reduce player stress without losing clarity.</p>
+          <div class="project-tags">
+            <span>UX Case Study</span>
+            <span>Game UI</span>
+            <span>Research-Led</span>
+          </div>
+          <span class="project-card-cta">View Project →</span>
+        </div>
+      </a>
+
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="section-head">
+      <p class="section-tag">02 / ABOUT</p>
+      <h2>About Me</h2>
+    </div>
+    <div class="about-content">
+      <p>I'm Derin Kuas, a game designer working across level design, mechanics, sound, and UI. I like building the systems that sit underneath a game's feel — the pacing of a level, the weight of a sound cue, the readability of an interface — and I've done that solo and as part of small, fast-moving teams.</p>
+      <div class="skills">
+        <span>Level Design</span>
+        <span>Game Mechanics</span>
+        <span>Sound Design</span>
+        <span>UI / UX Design</span>
+        <span>Character Design</span>
+        <span>Documentation</span>
+        <span>Unreal Engine 4 / 5</span>
+        <span>Unity</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="section-head">
+      <p class="section-tag">03 / CONTACT</p>
+      <h2>Let's Talk</h2>
+    </div>
+    <p class="contact-lead">Open to opportunities, collaborations, and conversations about games.</p>
+    <div class="contact-links">
+      <a href="mailto:derinkuas@hotmail.com" class="contact-card">
+        <span class="contact-label">Email</span>
+        <span class="contact-value">derinkuas@hotmail.com</span>
+      </a>
+      <a href="https://www.linkedin.com/in/derin-kuas-05a238280/" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">/in/derin-kuas</span>
+      </a>
+      <a href="https://derin-9.itch.io/time-ii-cure" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">itch.io</span>
+        <span class="contact-value">derin-9.itch.io</span>
+      </a>
+      <a href="assets/Derin_Kuas_CV.pdf" target="_blank" rel="noopener" class="contact-card">
+        <span class="contact-label">CV</span>
+        <span class="contact-value">Download PDF</span>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Derin Kuas. All rights reserved.</p>
+</footer>
+
+<script src="script.js?v=2"></script>
+</body>
+</html>

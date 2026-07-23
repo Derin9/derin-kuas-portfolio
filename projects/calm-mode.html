@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calm Competitive Mode — Derin Kuas</title>
+<meta name="description" content="Calm Competitive Mode — a UX research and design project reducing emotional stress in competitive FPS UI. Research, UI design, and Figma prototyping by Derin Kuas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="../index.html" class="logo">DERIN<span>KUAS</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="project-hero">
+    <a href="../index.html#projects" class="back-link">← All Projects</a>
+    <p class="hero-eyebrow">05 / FIGMA</p>
+    <h1>Calm Competitive Mode</h1>
+    <p class="project-roles-lg">UX Research · UI Design · Prototyping</p>
+    <div class="project-tags">
+      <span>UX Case Study</span>
+      <span>Game UI</span>
+      <span>Research-Led</span>
+    </div>
+    <div class="project-hero-actions">
+      <a href="https://clip-cleat-99490523.figma.site/" target="_blank" rel="noopener" class="btn btn-primary">View Prototype ↗</a>
+    </div>
+  </section>
+
+  <section class="project-media">
+    <div class="hero-image">
+      <img src="../assets/calmmode-hud.png" alt="Calm Mode HUD — soft orange damage feedback overlay">
+    </div>
+  </section>
+
+  <section class="project-body">
+    <div class="body-col">
+      <h2>Overview</h2>
+      <p>Calm Competitive Mode is a UX research and design project for my MSc in User Experience Design at Kingston University, tackling a specific problem: the interface choices in competitive FPS games — red damage flashes, punishing death screens, rank-heavy results screens — actively work against players' emotional wellbeing, often pushing stressed players toward tilt or rage-quitting. It's a problem I relate to directly as a competitive player myself.</p>
+
+      <h2>Research</h2>
+      <p>I ran semi-structured interviews with 8 FPS players spanning casual to competitive skill levels, asking about stressful gameplay moments, emotional responses to specific UI elements, and their openness to a "Calm Mode" concept. The signal was consistent: players repeatedly named red damage flashes, visual clutter, and rank/performance comparisons as their biggest stress drivers — and almost everyone said they'd use a calmer alternative if it existed.</p>
+
+      <h2>Design</h2>
+      <p>Based on those findings, I redesigned the three highest-stress touchpoints in Figma:</p>
+      <p><strong>HUD &amp; Damage Feedback</strong> — replaced the traditional red damage flash with a softer, warm orange edge overlay that briefly appears and fades within two seconds, keeping players aware of danger without the visual aggression.</p>
+      <p><strong>Death Screen</strong> — replaced punishing "you died" messaging with a guided breathing exercise, a short calming quote, and a gameplay tip, giving players a moment to reset emotionally before respawning.</p>
+      <p><strong>Results Screen</strong> — reframed the post-match summary around growth rather than rank or loss, pairing key stats with constructive performance insights instead of pure win/loss framing.</p>
+
+      <h2>Testing</h2>
+      <p>I ran a task-based usability walkthrough with 5 participants across the HUD, death screen, and results screen. Most found the prototype noticeably calmer and less stressful without losing clarity — the orange damage cue ("felt warm like sun") and the death screen's breathing exercise landed particularly well. The clearest feedback for iteration: some low-priority stats were too faint to read, the damage indicator needed directionality (which side the hit came from), and the full-screen death state felt slightly too disconnected from the live match for some players.</p>
+
+      <h2>Reflection</h2>
+      <p>The biggest lesson: "calm" doesn't mean removing information — competitive players still need clarity and control. The challenge was reducing emotional intensity while preserving usability, and testing with real players surfaced gaps (readability, context, directionality) that weren't obvious from the design alone. Even small changes — color, opacity, timing, wording — meaningfully shifted how stressful the game felt without sacrificing competitive clarity.</p>
+    </div>
+
+    <aside class="body-meta">
+      <div class="meta-block">
+        <span class="meta-label">Tool</span>
+        <span class="meta-value">Figma</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Type</span>
+        <span class="meta-value">MSc UX Design — Design Thinking Project</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Method</span>
+        <span class="meta-value">Semi-structured interviews + usability testing</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Participants</span>
+        <span class="meta-value">8 interviewed · 5 usability tested</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">My Role</span>
+        <span class="meta-value">UX Research, UI Design, Prototyping, Testing</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Status</span>
+        <span class="meta-value">Academic case study · concept prototype</span>
+      </div>
+    </aside>
+  </section>
+
+  <section class="shot-grid-section">
+    <h2>Prototype Screens</h2>
+    <div class="shot-grid">
+      <button class="gallery-thumb" data-full="../assets/calmmode-hud.png"><img src="../assets/calmmode-hud.png" alt="Calm Mode HUD — soft orange damage feedback overlay" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/calmmode-death.png"><img src="../assets/calmmode-death.png" alt="Calm Mode death screen — breathing exercise and calming quote" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/calmmode-results.png"><img src="../assets/calmmode-results.png" alt="Calm Mode results screen — growth-focused performance insights" loading="lazy"></button>
+    </div>
+    <p class="shot-caption">HUD damage feedback, death screen, and results screen — the three redesigned touchpoints tested with participants.</p>
+  </section>
+
+  <nav class="project-footer-nav">
+    <a href="wild-cards.html" class="btn btn-ghost">← Wild Cards</a>
+    <a href="../index.html#projects" class="btn btn-primary">Back to All Projects</a>
+  </nav>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Derin Kuas. All rights reserved.</p>
+</footer>
+
+<script src="../script.js?v=2"></script>
+</body>
+</html>

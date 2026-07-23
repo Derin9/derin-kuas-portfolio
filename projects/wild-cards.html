@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Wild Cards — Derin Kuas</title>
+<meta name="description" content="Wild Cards — a competitive PvP platformer built in Unity with Photon networking, where losing players draw comeback cards each round. UI design, sound design, and documentation by Derin Kuas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@400;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css?v=2">
+</head>
+<body>
+
+<div class="noise-overlay"></div>
+
+<header class="site-header">
+  <nav class="nav">
+    <a href="../index.html" class="logo">DERIN<span>KUAS</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="../index.html#projects">Projects</a></li>
+      <li><a href="../index.html#about">About</a></li>
+      <li><a href="../index.html#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+  <section class="project-hero">
+    <a href="../index.html#projects" class="back-link">← All Projects</a>
+    <p class="hero-eyebrow">04 / UNITY + PHOTON</p>
+    <span class="status-chip">Work In Progress</span>
+    <h1>Wild Cards</h1>
+    <p class="project-roles-lg">UI Design · Sound Design · Game Design Document</p>
+    <div class="project-tags">
+      <span>PvP Platformer</span>
+      <span>Multiplayer</span>
+      <span>Roguelike</span>
+    </div>
+    <div class="project-hero-actions">
+      <a href="../assets/WildCards_GDD.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download GDD ↗</a>
+    </div>
+  </section>
+
+  <section class="project-media">
+    <div class="hero-image">
+      <img src="../assets/wildcards-ui-mainmenu.jpg" alt="Wild Cards — main menu, neon cyan/pink sci-fi UI">
+    </div>
+  </section>
+
+  <section class="project-body">
+    <div class="body-col">
+      <h2>Overview</h2>
+      <p>Wild Cards is a competitive multiplayer PvP platformer built around a simple inversion: losing is rewarded, not punished. After every round, only the losing player draws a card from 2 random options — offensive, defensive, or mobility abilities that stack up to 5 deep across a match. First to 3 round wins takes the game, so a player down 0–2 isn't out, they're two cards away from an overpowered comeback build.</p>
+      <p>Every card is balanced against a strict 10-point budget split across Impact, Duration, and Cooldown, so a losing streak stays fair instead of snowballing into an unbeatable death spiral — high-impact cards carry long cooldowns or short durations, low-impact cards get more uptime. A new map loads each round, so no player can lean on a single layout. Built in Unity on Photon networking (PUN sync, networked bullets, lobby &amp; matchmaking), and still in active development.</p>
+
+      <h2>My Role</h2>
+      <p>Same team as Stillpoint. UI design was my core responsibility — the full player feedback layer, including the HUD (health, ammo/reload status, currently selected cards, round score, mini-map, enemy name), the card selection screen, scoreboard, main menu, loading screens, and death screen, all built around the game's neon cyan/pink, transparent-panel, angular sci-fi visual language. I also handled sound design, and wrote the Game Design Document — including the card list, the 10-point balancing budget, round structure, and multiplayer systems — keeping the design consistent as it evolved.</p>
+    </div>
+
+    <aside class="body-meta">
+      <div class="meta-block">
+        <span class="meta-label">Engine</span>
+        <span class="meta-value">Unity + Photon Networking</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Genre</span>
+        <span class="meta-value">PvP Platformer / Roguelike</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Match Structure</span>
+        <span class="meta-value">First to 3 Round Wins</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Card System</span>
+        <span class="meta-value">10 unique cards, stack up to 5, 10-point budget</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">Status</span>
+        <span class="meta-value">Work in Progress</span>
+      </div>
+      <div class="meta-block">
+        <span class="meta-label">My Role</span>
+        <span class="meta-value">UI Design, Sound Design, Game Design Document</span>
+      </div>
+      <div class="project-links">
+        <a href="https://purvp.netlify.app/wild-cards.html" target="_blank" rel="noopener">Play ↗</a>
+      </div>
+    </aside>
+  </section>
+
+  <section class="shot-grid-section">
+    <h2>Gameplay Video</h2>
+    <div class="media-embed">
+      <iframe src="https://www.youtube-nocookie.com/embed/MybMVpGkcfU" title="Wild Cards Gameplay" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </section>
+
+  <section class="shot-grid-section">
+    <h2>UI &amp; Player Feedback</h2>
+    <div class="shot-grid">
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-mainmenu.jpg"><img src="../assets/wildcards-ui-mainmenu.jpg" alt="Wild Cards — main menu" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-cardselect.jpg"><img src="../assets/wildcards-ui-cardselect.jpg" alt="Wild Cards — card selection screen" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-death.jpg"><img src="../assets/wildcards-ui-death.jpg" alt="Wild Cards — death screen" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-scoreboard.jpg"><img src="../assets/wildcards-ui-scoreboard.jpg" alt="Wild Cards — scoreboard" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-loading.jpg"><img src="../assets/wildcards-ui-loading.jpg" alt="Wild Cards — loading screen" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-health.jpg"><img src="../assets/wildcards-ui-health.jpg" alt="Wild Cards — HUD health bar" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-ammo.jpg"><img src="../assets/wildcards-ui-ammo.jpg" alt="Wild Cards — HUD ammo counter" loading="lazy"></button>
+      <button class="gallery-thumb" data-full="../assets/wildcards-ui-reload.jpg"><img src="../assets/wildcards-ui-reload.jpg" alt="Wild Cards — reload icon" loading="lazy"></button>
+    </div>
+    <p class="shot-caption">HUD elements, menus, and feedback screens from the GDD — designed around a neon cyan/pink, transparent-panel, angular sci-fi style.</p>
+  </section>
+
+  <nav class="project-footer-nav">
+    <a href="stillpoint.html" class="btn btn-ghost">← Stillpoint</a>
+    <a href="calm-mode.html" class="btn btn-primary">Next: Calm Competitive Mode →</a>
+  </nav>
+
+</main>
+
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<footer class="site-footer">
+  <p>&copy; <span id="year"></span> Derin Kuas. All rights reserved.</p>
+</footer>
+
+<script src="../script.js?v=2"></script>
+</body>
+</html>
